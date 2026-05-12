@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1d23;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #353b47;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #454d5d;
+}
+
+/* Base styles */
+html {
+  font-size: 15px;
+}
+
+body {
+  @apply bg-bg-primary text-text-primary font-sans;
+  line-height: 1.6;
+}
+
+/* Smooth accordion transitions */
+.accordion-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 200ms ease-out;
+}
+
+.accordion-content.open {
+  grid-template-rows: 1fr;
+}
+
+.accordion-content > div {
+  overflow: hidden;
+}
+
+/* Problem row transitions */
+.problem-row {
+  @apply transition-all duration-150 ease-out;
+}
+
+.problem-row:hover {
+  @apply bg-bg-tertiary;
+}
+
+.problem-row.selected {
+  @apply bg-bg-tertiary border-l-2 border-accent;
+}
+
+.problem-row.completed {
+  @apply opacity-60;
+}
+
+.problem-row.completed .problem-name {
+  @apply line-through;
+}
+
+/* Code block styles */
+.shiki {
+  @apply rounded-lg p-4 text-sm overflow-x-auto;
+  background-color: #1e2228 !important;
+}
+
+.shiki code {
+  @apply font-mono;
+}
+
+/* Mobile slide-in animation */
+@media (max-width: 768px) {
+  .detail-panel-enter {
+    animation: slideIn 200ms ease-out forwards;
+  }
+
+  .detail-panel-exit {
+    animation: slideOut 200ms ease-out forwards;
+  }
+
+  @keyframes slideIn {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes slideOut {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(100%);
+    }
+  }
+}
+
+/* Focus styles */
+input:focus,
+button:focus {
+  @apply outline-none ring-2 ring-accent ring-opacity-50;
+}
+
+/* Checkbox custom styling */
+input[type="checkbox"] {
+  @apply w-4 h-4 rounded border-border bg-bg-secondary cursor-pointer;
+  accent-color: #7aa2f7;
+}
+
+/* Sticky tier headers */
+.tier-header {
+  @apply sticky z-10;
+  top: 0;
+}
+
+.section-header {
+  position: relative;
+}
