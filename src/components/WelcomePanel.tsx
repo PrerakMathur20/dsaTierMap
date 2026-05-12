@@ -1,4 +1,4 @@
-import { BookOpen, Target, Zap, Trophy } from 'lucide-react';
+import { BookOpen } from 'lucide-react';
 import type { Problem, Tier } from '../data/types';
 
 interface WelcomePanelProps {

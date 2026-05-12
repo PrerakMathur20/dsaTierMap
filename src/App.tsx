@@ -1,5 +1,4 @@
 import { useState, useRef, useCallback } from 'react';
-import { ChevronLeft } from 'lucide-react';
 import { problems } from './data/problems';
 import type { Problem } from './data/types';
 import { useProgress } from './hooks/useProgress';

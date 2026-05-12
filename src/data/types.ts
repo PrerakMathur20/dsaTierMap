@@ -18,7 +18,7 @@ export interface Approach {
 }
 
 export interface Solution {
-  approach: 'Optimized' | 'Best';
+  approach: 'Brute Force' | 'Optimized' | 'Best';
   language: Language;
   code: string;
   explanation: string;
