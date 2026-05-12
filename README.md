@@ -1,4 +1,4 @@
-# DSA Prep Checklist
+# DSA Tier Map
 
 An interactive study site for Data Structures and Algorithms interview preparation. Contains 165 hand-curated problems organized into 5 priority tiers across 20 topic sections, with per-problem detail pages including problem statements, hints, approaches, code solutions in three languages, and dry-run walkthroughs.
 

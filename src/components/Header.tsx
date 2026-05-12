@@ -71,7 +71,7 @@ export const Header = forwardRef<HTMLInputElement, HeaderProps>(function Header(
       {/* Top row: Title, progress, actions */}
       <div className="flex items-center justify-between px-4 py-3">
         <div className="flex items-center gap-4">
-          <h1 className="text-xl font-semibold text-text-primary">DSA Prep Checklist</h1>
+          <h1 className="text-xl font-semibold text-text-primary">DSA Tier Map</h1>
           <div className="hidden sm:flex items-center gap-2 text-sm text-text-secondary">
             <span>{completedCount}</span>
             <span className="text-text-muted">/</span>

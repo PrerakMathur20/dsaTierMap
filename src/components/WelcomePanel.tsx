@@ -56,7 +56,7 @@ export function WelcomePanel({
           <div className="inline-flex items-center justify-center w-16 h-16 bg-accent/20 rounded-2xl mb-2">
             <BookOpen className="w-8 h-8 text-accent" />
           </div>
-          <h2 className="text-2xl font-semibold text-text-primary">DSA Prep Checklist</h2>
+          <h2 className="text-2xl font-semibold text-text-primary">DSA Tier Map</h2>
           <p className="text-text-secondary">
             Select a problem from the left to view details, hints, and solutions.
           </p>
